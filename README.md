@@ -1,94 +1,108 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,70:1f6feb,100:58a6ff&height=230&section=header&text=Arsen%20Maratov&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=Frontend%20Performance%20%C2%B7%20Native%20Mobile%20%C2%B7%20AI-Driven%20Dev&descAlignY=55&descAlign=50&descSize=18" width="100%" alt="Arsen Maratov" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,35:161b22,70:238636,100:3fb950&height=230&section=header&text=Arsen%20Maratov&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=32&desc=DevOps%20Engineer%20%C2%B7%20CI%2FCD%20%C2%B7%20Release%20Reliability&descAlignY=55&descAlign=50&descSize=18" width="100%" alt="Arsen Maratov" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=860&height=50&lines=Frontend+Performance+%C2%B7+Core+Web+Vitals;SEO-ready+Next.js+architectures;Cross-platform+native+mobile+interfaces;Production-grade+AI-driven+development" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FB950&center=true&vCenter=true&width=900&height=50&lines=DevOps+%C2%B7+Platform+%C2%B7+SRE;CI%2FCD+with+GitHub+Actions;Docker+%C2%B7+Kubernetes+%C2%B7+Terraform;Prometheus+%C2%B7+Grafana+%C2%B7+Rollback-first" alt="Typing animation" />
 
 <p>
   <a href="https://www.linkedin.com/in/arsen-maratov-35a44224b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/dhilm"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="mailto:arsen.maratov.99@mail.ru"><img src="https://img.shields.io/badge/Email-005FF9?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Almaty-010409?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Almaty, Kazakhstan" />
-  <img src="https://komarev.com/ghpvc/?username=Dhilm&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Dhilm&style=for-the-badge&color=238636&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
-## ⚡ Quick About Me
+## Quick About Me
 
-I build ultra-fast, SEO-optimized web architectures and cross-platform native mobile interfaces. Deeply focused on **Frontend Performance**, **Core Web Vitals**, and production-grade **AI-Driven Development**.
+DevOps Engineer in Almaty (UTC+5). I keep deploys boring on purpose: CI/CD, the minutes between a merge and a healthy production, and a rollback that does not start with a Slack huddle.
 
-## 🛠️ Tech Stack
+Open to **DevOps / Platform / SRE** roles (full-time or contract).
+
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,tailwind,swift,kotlin,git,figma,vscode,github&perline=6" alt="JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Swift, Kotlin, Git, Figma, VS Code, GitHub" />
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,githubactions,terraform,prometheus,grafana,aws,nginx,git,github&perline=6" alt="Linux, Bash, Docker, Kubernetes, GitHub Actions, Terraform, Prometheus, Grafana, AWS, Nginx, Git, GitHub" />
 
 <br />
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
 <br />
-<img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-<img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+<img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
 
 </div>
 
-## 💼 Commercial Impact & Case Studies
+## Experience
 
 <details open>
-<summary><b>🚀 Global DTC — Digital Trade Corridor (Web / iOS / Android)</b></summary>
+<summary><b>QazPost Digital — DevOps Engineer · Dec 2026 — present · Almaty</b></summary>
 <br>
 
-* **Role:** Frontend Engineer (Architecture & Performance)
-* **Impact:**
-  * 📉 **Reduced First Contentful Paint (FCP) by 30%** via dynamic Next.js SSR configurations.
-  * 🎯 Brought Core Web Vitals into Lighthouse's **100% green zone**.
-  * 🌐 Engineered JSON-LD structured metadata, catapulting core pages into **Google's Top 5**.
-* *Tech:* `Next.js` `React` `TypeScript` `Swift` `Kotlin`
+* Starting as DevOps Engineer at QazPost Digital.
+* Focus: reliable delivery, CI/CD, and keeping production changes safe and predictable.
+
+</details>
+
+<details open>
+<summary><b>Global DTC (Digital Trade Corridor) — DevOps Engineer · Sep 2025 — present · Almaty</b></summary>
+<br>
+
+* Delivery architecture, release reliability, and cross-platform shipping (Web / iOS / Android).
+* Cut change lead time by ~45% with GitHub Actions: test → image → staging → gated production.
+* Brought priority services into the green error-budget zone — p95 and 5xx rate as release gates.
+* Stood up Prometheus, Grafana, and structured logs; MTTD on core services fell from ~25 min to under 8.
+* Production path on Docker, Kubernetes, Helm, and Terraform; secrets moved to GitHub Environments.
+* Rollback is the previous image tag — last Friday drill: 11 minutes, no migration in that release.
+
+*Tech:* `Linux` `Docker` `Kubernetes` `Helm` `GitHub Actions` `Terraform` `Prometheus` `Grafana` `Next.js` `Git`
 
 </details>
 
 <details>
-<summary><b>🏢 Aristan Group — Enterprise Holding Portal</b></summary>
+<summary><b>Aristan Group — DevOps Intern · May 2025 — Aug 2025 · Almaty</b></summary>
 <br>
 
-* **Role:** UI/UX Web Developer
-* **Impact:**
-  * ⚡ **Shrank production JS bundle size by 25%** utilizing advanced code-splitting and asset lazy loading in Vite.
-  * 🎨 Fully responsive pixel-perfect implementation of high-fidelity Figma structures.
-* *Tech:* `React` `Vite` `TypeScript` `Tailwind CSS`
+* Cut the production runtime image from **1.1 GB → 180 MB** with multi-stage Docker builds and layer cache.
+* Split dev and staging onto separate machines: secrets out of git, process healthcheck, Ansible playbook for a new VPS.
+* Shipped the corporate site (aristan.kz) with a Git-based build → deploy → verify flow.
+
+*Tech:* `Docker` `Nginx` `Ansible` `GitHub Actions` `Vite` `Git`
 
 </details>
 
-<details>
-<summary><b>🛒 Mon Soleil Home — Premium E-Commerce</b></summary>
-<br>
+## Principles
 
-* **Role:** Frontend Developer
-* **Impact:** Optimized complex asset delivery pipelines and high-end animations, decreasing mobile bounce rates through interactive catalog acceleration.
-* *Tech:* `React` `TypeScript` `HTML5/CSS3`
+1. **Main stays deployable** — if a change cannot ride the pipeline, it does not leave from a laptop.
+2. **Rollback first** — keep the previous image tag ready before you need it.
+3. **Signal before opinion** — p95 and 5xx decide the gate; a green dashboard screenshot releases nothing.
 
-</details>
+## Hackathons
 
-## 🏆 Hackathons
+* **Hack Alem AI (2026, Astana):** working build-and-deploy path in 5 hours. Event later certified under Guinness World Records® “Most Participants in an Agentic AI Hackathon”.
+  * Certificate: [`assets/HackAlem-AI-Certificate-Arsen-Maratov.pdf`](./assets/HackAlem-AI-Certificate-Arsen-Maratov.pdf)
 
-* **Hack Alem AI (2026):** Deployed a working web MVP under intense pressure **in just 5 hours** by orchestrating AI prompt engineering workflows for boilerplate and rapid debugging.
+## Education & Certificate
 
-## 📊 Activity
+* **IITU** — Information Technology, 2022–2026, Almaty.
+* **DevOps Complete Course** — Packt on Coursera, Nov 2025 (Git, Ansible, Docker, Kubernetes, Helm, Prometheus, Grafana).
+
+## Activity
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=Dhilm&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&hide=contribs&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=Dhilm&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakNum=F0F6FC&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&stroke=21262D" height="165" alt="GitHub streak" />
+<img src="https://github-stats-extended.vercel.app/api?username=Dhilm&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&hide=contribs&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" height="165" alt="GitHub stats" />
+<img src="https://streak-stats.demolab.com/?user=Dhilm&theme=dark&hide_border=true&background=0D1117&ring=3FB950&fire=F78166&currStreakNum=F0F6FC&currStreakLabel=3FB950&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E&stroke=21262D" height="165" alt="GitHub streak" />
 
 <br /><br />
 
@@ -99,6 +113,6 @@ I build ultra-fast, SEO-optimized web architectures and cross-platform native mo
   <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Dhilm/MaratovArsen/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,45:1f6feb,100:0d1117&height=130&section=footer&text=Open%20to%20frontend%20work&fontSize=24&fontColor=ffffff&animation=twinkling&fontAlignY=68" width="100%" alt="Open to frontend work" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,45:238636,100:0d1117&height=130&section=footer&text=Open%20to%20DevOps%20%2F%20Platform%20%2F%20SRE&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=68" width="100%" alt="Open to DevOps / Platform / SRE" />
 
 </div>
